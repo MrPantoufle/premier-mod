@@ -1,0 +1,7 @@
+ManifestFileVersion: 0
+CRC: 3948242190
+AssetBundleManifest:
+  AssetBundleInfos:
+    Info_0:
+      Name: premierassets
+      Dependencies: {}
